@@ -111,8 +111,8 @@ Pergunta única lembrando de uma conversa anterior:
 python -m agente --sessao aula1 "Agora me dê um exemplo em Java"
 ```
 
-No modelo 7b em CPU, uma resposta leva em torno de 1 a 2 minutos, e as que passam pela revisão
-do Guardião levam mais. O terminal mostra qual agente está trabalhando.
+No modelo 7b em CPU, uma resposta leva de 1 a 4 minutos (a primeira é a mais lenta, porque o
+Ollama carrega o modelo). Enquanto isso, o terminal mostra qual agente está trabalhando.
 
 ### Configuração
 
